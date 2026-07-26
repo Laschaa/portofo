@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="120" viewBox="0 0 600 120">
+  <rect width="100%" height="100%" fill="none"/>
+  <g>
+    <image href="oneforge-logo.webp" x="0" y="0" height="96" preserveAspectRatio="xMidYMid meet" />
+    <image href="steifs-logo.webp" x="120" y="12" height="72" preserveAspectRatio="xMidYMid meet" />
+  </g>
+</svg>
